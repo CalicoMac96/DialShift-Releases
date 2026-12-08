@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
-  "build": 8,
-  "releasedAt": "2026-12-07T22:32:30+01:00",
-  "notes": "Feed degli aggiornamenti remoti puntato alla repo dedicata CalicoMac96/DialShift-Releases (il codice sorgente resta privato).",
-  "downloadURL": "https://github.com/CalicoMac96/DialShift-Releases/releases/download/v1.3.1/DialShift-1.3.1.dmg"
+  "version": "1.4.0",
+  "build": 9,
+  "releasedAt": "2026-12-08T00:12:00+01:00",
+  "notes": "Corretta l'impaginazione multi-pagina per DOCX, TXT, Markdown e documenti di testo; aggiunto il supporto completo ai fogli di calcolo (XLSX, CSV, TSV, ODS) con pannello opzioni di conversione; aumentato il contrasto Liquid Glass del menu Impostazioni.",
+  "downloadURL": "https://raw.githubusercontent.com/CalicoMac96/DialShift-Releases/main/DialShift-1.4.0.dmg"
 }
